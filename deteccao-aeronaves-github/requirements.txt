@@ -1,0 +1,13 @@
+# Dependências do notebook. PyTorch é instalado como dependência do Ultralytics.
+# No Colab, a célula de instalação já prepara o ambiente.
+ultralytics
+opencv-python
+numpy
+pandas
+matplotlib
+scikit-learn
+scikit-image
+tqdm
+joblib
+threadpoolctl
+jupyter

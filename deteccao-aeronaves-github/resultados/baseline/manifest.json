@@ -1,0 +1,3839 @@
+{
+  "seed": 42,
+  "max_side": 512,
+  "limits": {
+    "train": 240,
+    "val": 24,
+    "test": 30
+  },
+  "splits": {
+    "train": [
+      {
+        "image_id": "2136392",
+        "image_path": "/content/aircraft_project/processed/train/2136392.jpg",
+        "bbox": [
+          7,
+          66,
+          509,
+          245
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 342
+      },
+      {
+        "image_id": "0487358",
+        "image_path": "/content/aircraft_project/processed/train/0487358.jpg",
+        "bbox": [
+          1,
+          84,
+          510,
+          233
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "1429966",
+        "image_path": "/content/aircraft_project/processed/train/1429966.jpg",
+        "bbox": [
+          4,
+          82,
+          508,
+          228
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1200648",
+        "image_path": "/content/aircraft_project/processed/train/1200648.jpg",
+        "bbox": [
+          2,
+          94,
+          510,
+          238
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 346
+      },
+      {
+        "image_id": "1586905",
+        "image_path": "/content/aircraft_project/processed/train/1586905.jpg",
+        "bbox": [
+          19,
+          27,
+          497,
+          352
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 381
+      },
+      {
+        "image_id": "0181735",
+        "image_path": "/content/aircraft_project/processed/train/0181735.jpg",
+        "bbox": [
+          25,
+          75,
+          499,
+          236
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 334
+      },
+      {
+        "image_id": "0853774",
+        "image_path": "/content/aircraft_project/processed/train/0853774.jpg",
+        "bbox": [
+          6,
+          59,
+          505,
+          211
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 339
+      },
+      {
+        "image_id": "1918305",
+        "image_path": "/content/aircraft_project/processed/train/1918305.jpg",
+        "bbox": [
+          3,
+          65,
+          508,
+          239
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 342
+      },
+      {
+        "image_id": "1194995",
+        "image_path": "/content/aircraft_project/processed/train/1194995.jpg",
+        "bbox": [
+          2,
+          61,
+          509,
+          281
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0744234",
+        "image_path": "/content/aircraft_project/processed/train/0744234.jpg",
+        "bbox": [
+          3,
+          99,
+          510,
+          234
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "0072368",
+        "image_path": "/content/aircraft_project/processed/train/0072368.jpg",
+        "bbox": [
+          6,
+          69,
+          511,
+          176
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 252
+      },
+      {
+        "image_id": "0361614",
+        "image_path": "/content/aircraft_project/processed/train/0361614.jpg",
+        "bbox": [
+          0,
+          0,
+          483,
+          332
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1223202",
+        "image_path": "/content/aircraft_project/processed/train/1223202.jpg",
+        "bbox": [
+          0,
+          73,
+          511,
+          294
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 349
+      },
+      {
+        "image_id": "0449729",
+        "image_path": "/content/aircraft_project/processed/train/0449729.jpg",
+        "bbox": [
+          11,
+          88,
+          499,
+          243
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 344
+      },
+      {
+        "image_id": "1330831",
+        "image_path": "/content/aircraft_project/processed/train/1330831.jpg",
+        "bbox": [
+          8,
+          84,
+          511,
+          247
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 341
+      },
+      {
+        "image_id": "0870126",
+        "image_path": "/content/aircraft_project/processed/train/0870126.jpg",
+        "bbox": [
+          0,
+          46,
+          511,
+          322
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1486858",
+        "image_path": "/content/aircraft_project/processed/train/1486858.jpg",
+        "bbox": [
+          4,
+          96,
+          504,
+          228
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "2186493",
+        "image_path": "/content/aircraft_project/processed/train/2186493.jpg",
+        "bbox": [
+          7,
+          81,
+          507,
+          238
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 341
+      },
+      {
+        "image_id": "1582400",
+        "image_path": "/content/aircraft_project/processed/train/1582400.jpg",
+        "bbox": [
+          1,
+          91,
+          509,
+          233
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1883803",
+        "image_path": "/content/aircraft_project/processed/train/1883803.jpg",
+        "bbox": [
+          2,
+          70,
+          508,
+          248
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0301977",
+        "image_path": "/content/aircraft_project/processed/train/0301977.jpg",
+        "bbox": [
+          10,
+          105,
+          506,
+          289
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 372
+      },
+      {
+        "image_id": "1379983",
+        "image_path": "/content/aircraft_project/processed/train/1379983.jpg",
+        "bbox": [
+          5,
+          121,
+          507,
+          225
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1834788",
+        "image_path": "/content/aircraft_project/processed/train/1834788.jpg",
+        "bbox": [
+          8,
+          92,
+          512,
+          276
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 343
+      },
+      {
+        "image_id": "2074640",
+        "image_path": "/content/aircraft_project/processed/train/2074640.jpg",
+        "bbox": [
+          3,
+          85,
+          510,
+          276
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 344
+      },
+      {
+        "image_id": "0410062",
+        "image_path": "/content/aircraft_project/processed/train/0410062.jpg",
+        "bbox": [
+          9,
+          104,
+          512,
+          232
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 330
+      },
+      {
+        "image_id": "1698129",
+        "image_path": "/content/aircraft_project/processed/train/1698129.jpg",
+        "bbox": [
+          0,
+          65,
+          511,
+          289
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 345
+      },
+      {
+        "image_id": "1031455",
+        "image_path": "/content/aircraft_project/processed/train/1031455.jpg",
+        "bbox": [
+          0,
+          0,
+          487,
+          66
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "2211307",
+        "image_path": "/content/aircraft_project/processed/train/2211307.jpg",
+        "bbox": [
+          4,
+          45,
+          501,
+          237
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1377655",
+        "image_path": "/content/aircraft_project/processed/train/1377655.jpg",
+        "bbox": [
+          15,
+          129,
+          502,
+          237
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 357
+      },
+      {
+        "image_id": "0692098",
+        "image_path": "/content/aircraft_project/processed/train/0692098.jpg",
+        "bbox": [
+          12,
+          137,
+          500,
+          259
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 373
+      },
+      {
+        "image_id": "1539422",
+        "image_path": "/content/aircraft_project/processed/train/1539422.jpg",
+        "bbox": [
+          3,
+          74,
+          510,
+          223
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 339
+      },
+      {
+        "image_id": "0819084",
+        "image_path": "/content/aircraft_project/processed/train/0819084.jpg",
+        "bbox": [
+          7,
+          86,
+          504,
+          213
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 339
+      },
+      {
+        "image_id": "1858302",
+        "image_path": "/content/aircraft_project/processed/train/1858302.jpg",
+        "bbox": [
+          22,
+          89,
+          507,
+          223
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 344
+      },
+      {
+        "image_id": "0496749",
+        "image_path": "/content/aircraft_project/processed/train/0496749.jpg",
+        "bbox": [
+          8,
+          77,
+          511,
+          218
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 315
+      },
+      {
+        "image_id": "1948449",
+        "image_path": "/content/aircraft_project/processed/train/1948449.jpg",
+        "bbox": [
+          1,
+          16,
+          512,
+          280
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 346
+      },
+      {
+        "image_id": "2244841",
+        "image_path": "/content/aircraft_project/processed/train/2244841.jpg",
+        "bbox": [
+          1,
+          72,
+          510,
+          216
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1940512",
+        "image_path": "/content/aircraft_project/processed/train/1940512.jpg",
+        "bbox": [
+          12,
+          89,
+          510,
+          333
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1336856",
+        "image_path": "/content/aircraft_project/processed/train/1336856.jpg",
+        "bbox": [
+          13,
+          83,
+          500,
+          217
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "1906084",
+        "image_path": "/content/aircraft_project/processed/train/1906084.jpg",
+        "bbox": [
+          7,
+          53,
+          503,
+          253
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "0564217",
+        "image_path": "/content/aircraft_project/processed/train/0564217.jpg",
+        "bbox": [
+          20,
+          29,
+          504,
+          221
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 294
+      },
+      {
+        "image_id": "1231108",
+        "image_path": "/content/aircraft_project/processed/train/1231108.jpg",
+        "bbox": [
+          8,
+          84,
+          503,
+          243
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1254669",
+        "image_path": "/content/aircraft_project/processed/train/1254669.jpg",
+        "bbox": [
+          1,
+          98,
+          510,
+          237
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 345
+      },
+      {
+        "image_id": "1723103",
+        "image_path": "/content/aircraft_project/processed/train/1723103.jpg",
+        "bbox": [
+          16,
+          32,
+          498,
+          291
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 340
+      },
+      {
+        "image_id": "0193729",
+        "image_path": "/content/aircraft_project/processed/train/0193729.jpg",
+        "bbox": [
+          13,
+          104,
+          499,
+          228
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 301
+      },
+      {
+        "image_id": "0056331",
+        "image_path": "/content/aircraft_project/processed/train/0056331.jpg",
+        "bbox": [
+          14,
+          74,
+          484,
+          244
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 350
+      },
+      {
+        "image_id": "1560946",
+        "image_path": "/content/aircraft_project/processed/train/1560946.jpg",
+        "bbox": [
+          8,
+          56,
+          504,
+          258
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 340
+      },
+      {
+        "image_id": "1371730",
+        "image_path": "/content/aircraft_project/processed/train/1371730.jpg",
+        "bbox": [
+          51,
+          127,
+          462,
+          276
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 358
+      },
+      {
+        "image_id": "2162060",
+        "image_path": "/content/aircraft_project/processed/train/2162060.jpg",
+        "bbox": [
+          14,
+          89,
+          489,
+          248
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1683145",
+        "image_path": "/content/aircraft_project/processed/train/1683145.jpg",
+        "bbox": [
+          19,
+          87,
+          482,
+          239
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 360
+      },
+      {
+        "image_id": "0233765",
+        "image_path": "/content/aircraft_project/processed/train/0233765.jpg",
+        "bbox": [
+          16,
+          114,
+          498,
+          238
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 344
+      },
+      {
+        "image_id": "1541390",
+        "image_path": "/content/aircraft_project/processed/train/1541390.jpg",
+        "bbox": [
+          4,
+          81,
+          509,
+          229
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0956171",
+        "image_path": "/content/aircraft_project/processed/train/0956171.jpg",
+        "bbox": [
+          15,
+          66,
+          506,
+          249
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 342
+      },
+      {
+        "image_id": "0063918",
+        "image_path": "/content/aircraft_project/processed/train/0063918.jpg",
+        "bbox": [
+          3,
+          22,
+          498,
+          225
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 303
+      },
+      {
+        "image_id": "1284239",
+        "image_path": "/content/aircraft_project/processed/train/1284239.jpg",
+        "bbox": [
+          3,
+          87,
+          510,
+          225
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "1910711",
+        "image_path": "/content/aircraft_project/processed/train/1910711.jpg",
+        "bbox": [
+          6,
+          86,
+          507,
+          222
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "0074245",
+        "image_path": "/content/aircraft_project/processed/train/0074245.jpg",
+        "bbox": [
+          0,
+          51,
+          496,
+          241
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 303
+      },
+      {
+        "image_id": "0550468",
+        "image_path": "/content/aircraft_project/processed/train/0550468.jpg",
+        "bbox": [
+          9,
+          75,
+          502,
+          247
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1616482",
+        "image_path": "/content/aircraft_project/processed/train/1616482.jpg",
+        "bbox": [
+          3,
+          120,
+          508,
+          237
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0936618",
+        "image_path": "/content/aircraft_project/processed/train/0936618.jpg",
+        "bbox": [
+          8,
+          71,
+          494,
+          244
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1146631",
+        "image_path": "/content/aircraft_project/processed/train/1146631.jpg",
+        "bbox": [
+          9,
+          92,
+          505,
+          209
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 342
+      },
+      {
+        "image_id": "2168375",
+        "image_path": "/content/aircraft_project/processed/train/2168375.jpg",
+        "bbox": [
+          4,
+          119,
+          508,
+          241
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1889550",
+        "image_path": "/content/aircraft_project/processed/train/1889550.jpg",
+        "bbox": [
+          1,
+          86,
+          509,
+          228
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0038598",
+        "image_path": "/content/aircraft_project/processed/train/0038598.jpg",
+        "bbox": [
+          61,
+          0,
+          511,
+          380
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 380
+      },
+      {
+        "image_id": "0483243",
+        "image_path": "/content/aircraft_project/processed/train/0483243.jpg",
+        "bbox": [
+          1,
+          74,
+          507,
+          232
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "0977330",
+        "image_path": "/content/aircraft_project/processed/train/0977330.jpg",
+        "bbox": [
+          3,
+          69,
+          511,
+          250
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "1246918",
+        "image_path": "/content/aircraft_project/processed/train/1246918.jpg",
+        "bbox": [
+          9,
+          97,
+          496,
+          220
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 346
+      },
+      {
+        "image_id": "2158999",
+        "image_path": "/content/aircraft_project/processed/train/2158999.jpg",
+        "bbox": [
+          1,
+          74,
+          511,
+          246
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0182729",
+        "image_path": "/content/aircraft_project/processed/train/0182729.jpg",
+        "bbox": [
+          17,
+          96,
+          500,
+          226
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 340
+      },
+      {
+        "image_id": "1795170",
+        "image_path": "/content/aircraft_project/processed/train/1795170.jpg",
+        "bbox": [
+          5,
+          64,
+          509,
+          257
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0066425",
+        "image_path": "/content/aircraft_project/processed/train/0066425.jpg",
+        "bbox": [
+          27,
+          76,
+          472,
+          236
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 342
+      },
+      {
+        "image_id": "0174884",
+        "image_path": "/content/aircraft_project/processed/train/0174884.jpg",
+        "bbox": [
+          4,
+          89,
+          502,
+          223
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 303
+      },
+      {
+        "image_id": "1253432",
+        "image_path": "/content/aircraft_project/processed/train/1253432.jpg",
+        "bbox": [
+          30,
+          80,
+          483,
+          251
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 350
+      },
+      {
+        "image_id": "0783933",
+        "image_path": "/content/aircraft_project/processed/train/0783933.jpg",
+        "bbox": [
+          3,
+          81,
+          510,
+          258
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "1003141",
+        "image_path": "/content/aircraft_project/processed/train/1003141.jpg",
+        "bbox": [
+          24,
+          69,
+          483,
+          237
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 374
+      },
+      {
+        "image_id": "1158572",
+        "image_path": "/content/aircraft_project/processed/train/1158572.jpg",
+        "bbox": [
+          4,
+          63,
+          506,
+          255
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "0737605",
+        "image_path": "/content/aircraft_project/processed/train/0737605.jpg",
+        "bbox": [
+          7,
+          41,
+          494,
+          283
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 341
+      },
+      {
+        "image_id": "2118954",
+        "image_path": "/content/aircraft_project/processed/train/2118954.jpg",
+        "bbox": [
+          2,
+          96,
+          507,
+          256
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 342
+      },
+      {
+        "image_id": "1340282",
+        "image_path": "/content/aircraft_project/processed/train/1340282.jpg",
+        "bbox": [
+          8,
+          111,
+          508,
+          212
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0062669",
+        "image_path": "/content/aircraft_project/processed/train/0062669.jpg",
+        "bbox": [
+          12,
+          85,
+          496,
+          224
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 291
+      },
+      {
+        "image_id": "1605154",
+        "image_path": "/content/aircraft_project/processed/train/1605154.jpg",
+        "bbox": [
+          8,
+          67,
+          504,
+          233
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1361692",
+        "image_path": "/content/aircraft_project/processed/train/1361692.jpg",
+        "bbox": [
+          0,
+          57,
+          511,
+          282
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 340
+      },
+      {
+        "image_id": "0357855",
+        "image_path": "/content/aircraft_project/processed/train/0357855.jpg",
+        "bbox": [
+          38,
+          69,
+          473,
+          233
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 374
+      },
+      {
+        "image_id": "0063277",
+        "image_path": "/content/aircraft_project/processed/train/0063277.jpg",
+        "bbox": [
+          21,
+          70,
+          499,
+          234
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 303
+      },
+      {
+        "image_id": "1187867",
+        "image_path": "/content/aircraft_project/processed/train/1187867.jpg",
+        "bbox": [
+          44,
+          96,
+          484,
+          230
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 340
+      },
+      {
+        "image_id": "1534376",
+        "image_path": "/content/aircraft_project/processed/train/1534376.jpg",
+        "bbox": [
+          0,
+          93,
+          508,
+          232
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 339
+      },
+      {
+        "image_id": "1973442",
+        "image_path": "/content/aircraft_project/processed/train/1973442.jpg",
+        "bbox": [
+          4,
+          100,
+          503,
+          234
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 339
+      },
+      {
+        "image_id": "1331909",
+        "image_path": "/content/aircraft_project/processed/train/1331909.jpg",
+        "bbox": [
+          0,
+          49,
+          511,
+          292
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0487316",
+        "image_path": "/content/aircraft_project/processed/train/0487316.jpg",
+        "bbox": [
+          2,
+          81,
+          509,
+          256
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "2083668",
+        "image_path": "/content/aircraft_project/processed/train/2083668.jpg",
+        "bbox": [
+          2,
+          90,
+          509,
+          246
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1753661",
+        "image_path": "/content/aircraft_project/processed/train/1753661.jpg",
+        "bbox": [
+          2,
+          92,
+          509,
+          236
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "2171042",
+        "image_path": "/content/aircraft_project/processed/train/2171042.jpg",
+        "bbox": [
+          5,
+          67,
+          503,
+          219
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "0361575",
+        "image_path": "/content/aircraft_project/processed/train/0361575.jpg",
+        "bbox": [
+          0,
+          52,
+          503,
+          251
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 339
+      },
+      {
+        "image_id": "1385076",
+        "image_path": "/content/aircraft_project/processed/train/1385076.jpg",
+        "bbox": [
+          9,
+          45,
+          505,
+          256
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1891190",
+        "image_path": "/content/aircraft_project/processed/train/1891190.jpg",
+        "bbox": [
+          7,
+          98,
+          504,
+          217
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "1931136",
+        "image_path": "/content/aircraft_project/processed/train/1931136.jpg",
+        "bbox": [
+          9,
+          61,
+          505,
+          255
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0127633",
+        "image_path": "/content/aircraft_project/processed/train/0127633.jpg",
+        "bbox": [
+          12,
+          51,
+          501,
+          240
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 334
+      },
+      {
+        "image_id": "1285638",
+        "image_path": "/content/aircraft_project/processed/train/1285638.jpg",
+        "bbox": [
+          1,
+          98,
+          508,
+          243
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1627581",
+        "image_path": "/content/aircraft_project/processed/train/1627581.jpg",
+        "bbox": [
+          3,
+          87,
+          505,
+          235
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1093636",
+        "image_path": "/content/aircraft_project/processed/train/1093636.jpg",
+        "bbox": [
+          4,
+          72,
+          508,
+          241
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0129325",
+        "image_path": "/content/aircraft_project/processed/train/0129325.jpg",
+        "bbox": [
+          16,
+          55,
+          488,
+          246
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 326
+      },
+      {
+        "image_id": "1253163",
+        "image_path": "/content/aircraft_project/processed/train/1253163.jpg",
+        "bbox": [
+          14,
+          76,
+          500,
+          240
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 351
+      },
+      {
+        "image_id": "1041757",
+        "image_path": "/content/aircraft_project/processed/train/1041757.jpg",
+        "bbox": [
+          5,
+          25,
+          504,
+          270
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 344
+      },
+      {
+        "image_id": "2243568",
+        "image_path": "/content/aircraft_project/processed/train/2243568.jpg",
+        "bbox": [
+          7,
+          72,
+          496,
+          263
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1561334",
+        "image_path": "/content/aircraft_project/processed/train/1561334.jpg",
+        "bbox": [
+          4,
+          74,
+          508,
+          228
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 339
+      },
+      {
+        "image_id": "0942395",
+        "image_path": "/content/aircraft_project/processed/train/0942395.jpg",
+        "bbox": [
+          14,
+          89,
+          495,
+          265
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 378
+      },
+      {
+        "image_id": "1323660",
+        "image_path": "/content/aircraft_project/processed/train/1323660.jpg",
+        "bbox": [
+          9,
+          121,
+          499,
+          236
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1615563",
+        "image_path": "/content/aircraft_project/processed/train/1615563.jpg",
+        "bbox": [
+          19,
+          73,
+          495,
+          248
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 343
+      },
+      {
+        "image_id": "1354218",
+        "image_path": "/content/aircraft_project/processed/train/1354218.jpg",
+        "bbox": [
+          0,
+          31,
+          510,
+          267
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 362
+      },
+      {
+        "image_id": "2219111",
+        "image_path": "/content/aircraft_project/processed/train/2219111.jpg",
+        "bbox": [
+          12,
+          87,
+          503,
+          238
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 344
+      },
+      {
+        "image_id": "0451224",
+        "image_path": "/content/aircraft_project/processed/train/0451224.jpg",
+        "bbox": [
+          8,
+          116,
+          501,
+          271
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 372
+      },
+      {
+        "image_id": "0821422",
+        "image_path": "/content/aircraft_project/processed/train/0821422.jpg",
+        "bbox": [
+          9,
+          91,
+          502,
+          218
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 334
+      },
+      {
+        "image_id": "2213535",
+        "image_path": "/content/aircraft_project/processed/train/2213535.jpg",
+        "bbox": [
+          2,
+          79,
+          510,
+          231
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1079168",
+        "image_path": "/content/aircraft_project/processed/train/1079168.jpg",
+        "bbox": [
+          0,
+          136,
+          511,
+          338
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0139685",
+        "image_path": "/content/aircraft_project/processed/train/0139685.jpg",
+        "bbox": [
+          24,
+          118,
+          497,
+          246
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 343
+      },
+      {
+        "image_id": "2010325",
+        "image_path": "/content/aircraft_project/processed/train/2010325.jpg",
+        "bbox": [
+          7,
+          53,
+          503,
+          253
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1567620",
+        "image_path": "/content/aircraft_project/processed/train/1567620.jpg",
+        "bbox": [
+          6,
+          70,
+          503,
+          296
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 345
+      },
+      {
+        "image_id": "0316509",
+        "image_path": "/content/aircraft_project/processed/train/0316509.jpg",
+        "bbox": [
+          0,
+          21,
+          511,
+          335
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 335
+      },
+      {
+        "image_id": "1062969",
+        "image_path": "/content/aircraft_project/processed/train/1062969.jpg",
+        "bbox": [
+          34,
+          93,
+          484,
+          223
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1261425",
+        "image_path": "/content/aircraft_project/processed/train/1261425.jpg",
+        "bbox": [
+          8,
+          92,
+          507,
+          268
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 342
+      },
+      {
+        "image_id": "2106885",
+        "image_path": "/content/aircraft_project/processed/train/2106885.jpg",
+        "bbox": [
+          10,
+          91,
+          467,
+          213
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1885830",
+        "image_path": "/content/aircraft_project/processed/train/1885830.jpg",
+        "bbox": [
+          8,
+          54,
+          503,
+          249
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "0995399",
+        "image_path": "/content/aircraft_project/processed/train/0995399.jpg",
+        "bbox": [
+          1,
+          69,
+          509,
+          258
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "1864330",
+        "image_path": "/content/aircraft_project/processed/train/1864330.jpg",
+        "bbox": [
+          2,
+          55,
+          508,
+          266
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "2259663",
+        "image_path": "/content/aircraft_project/processed/train/2259663.jpg",
+        "bbox": [
+          8,
+          81,
+          498,
+          255
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1098953",
+        "image_path": "/content/aircraft_project/processed/train/1098953.jpg",
+        "bbox": [
+          4,
+          86,
+          509,
+          220
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 346
+      },
+      {
+        "image_id": "1514936",
+        "image_path": "/content/aircraft_project/processed/train/1514936.jpg",
+        "bbox": [
+          2,
+          78,
+          510,
+          231
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "1871885",
+        "image_path": "/content/aircraft_project/processed/train/1871885.jpg",
+        "bbox": [
+          26,
+          98,
+          497,
+          242
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 356
+      },
+      {
+        "image_id": "2061717",
+        "image_path": "/content/aircraft_project/processed/train/2061717.jpg",
+        "bbox": [
+          6,
+          86,
+          447,
+          237
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1412287",
+        "image_path": "/content/aircraft_project/processed/train/1412287.jpg",
+        "bbox": [
+          0,
+          13,
+          511,
+          330
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 341
+      },
+      {
+        "image_id": "0957983",
+        "image_path": "/content/aircraft_project/processed/train/0957983.jpg",
+        "bbox": [
+          4,
+          77,
+          506,
+          251
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "0745361",
+        "image_path": "/content/aircraft_project/processed/train/0745361.jpg",
+        "bbox": [
+          112,
+          59,
+          511,
+          338
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1001620",
+        "image_path": "/content/aircraft_project/processed/train/1001620.jpg",
+        "bbox": [
+          10,
+          47,
+          508,
+          218
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0062708",
+        "image_path": "/content/aircraft_project/processed/train/0062708.jpg",
+        "bbox": [
+          0,
+          70,
+          494,
+          176
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 276
+      },
+      {
+        "image_id": "1905022",
+        "image_path": "/content/aircraft_project/processed/train/1905022.jpg",
+        "bbox": [
+          5,
+          100,
+          506,
+          234
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 340
+      },
+      {
+        "image_id": "2080548",
+        "image_path": "/content/aircraft_project/processed/train/2080548.jpg",
+        "bbox": [
+          2,
+          27,
+          511,
+          255
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0637453",
+        "image_path": "/content/aircraft_project/processed/train/0637453.jpg",
+        "bbox": [
+          3,
+          52,
+          511,
+          269
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1607467",
+        "image_path": "/content/aircraft_project/processed/train/1607467.jpg",
+        "bbox": [
+          12,
+          72,
+          512,
+          239
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 341
+      },
+      {
+        "image_id": "1255846",
+        "image_path": "/content/aircraft_project/processed/train/1255846.jpg",
+        "bbox": [
+          4,
+          80,
+          510,
+          253
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "0694546",
+        "image_path": "/content/aircraft_project/processed/train/0694546.jpg",
+        "bbox": [
+          1,
+          69,
+          507,
+          230
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "0454595",
+        "image_path": "/content/aircraft_project/processed/train/0454595.jpg",
+        "bbox": [
+          2,
+          81,
+          508,
+          223
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "1042661",
+        "image_path": "/content/aircraft_project/processed/train/1042661.jpg",
+        "bbox": [
+          25,
+          98,
+          476,
+          224
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 342
+      },
+      {
+        "image_id": "1386685",
+        "image_path": "/content/aircraft_project/processed/train/1386685.jpg",
+        "bbox": [
+          3,
+          77,
+          508,
+          238
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "2266584",
+        "image_path": "/content/aircraft_project/processed/train/2266584.jpg",
+        "bbox": [
+          12,
+          66,
+          504,
+          261
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0337282",
+        "image_path": "/content/aircraft_project/processed/train/0337282.jpg",
+        "bbox": [
+          7,
+          65,
+          507,
+          249
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "1303402",
+        "image_path": "/content/aircraft_project/processed/train/1303402.jpg",
+        "bbox": [
+          12,
+          107,
+          503,
+          226
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 344
+      },
+      {
+        "image_id": "1714716",
+        "image_path": "/content/aircraft_project/processed/train/1714716.jpg",
+        "bbox": [
+          17,
+          76,
+          493,
+          237
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 362
+      },
+      {
+        "image_id": "2188154",
+        "image_path": "/content/aircraft_project/processed/train/2188154.jpg",
+        "bbox": [
+          3,
+          50,
+          507,
+          245
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1820311",
+        "image_path": "/content/aircraft_project/processed/train/1820311.jpg",
+        "bbox": [
+          11,
+          64,
+          499,
+          248
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1522867",
+        "image_path": "/content/aircraft_project/processed/train/1522867.jpg",
+        "bbox": [
+          8,
+          60,
+          508,
+          230
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1192235",
+        "image_path": "/content/aircraft_project/processed/train/1192235.jpg",
+        "bbox": [
+          0,
+          87,
+          509,
+          243
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "0382052",
+        "image_path": "/content/aircraft_project/processed/train/0382052.jpg",
+        "bbox": [
+          7,
+          70,
+          499,
+          229
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1254187",
+        "image_path": "/content/aircraft_project/processed/train/1254187.jpg",
+        "bbox": [
+          4,
+          65,
+          507,
+          258
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 341
+      },
+      {
+        "image_id": "2259875",
+        "image_path": "/content/aircraft_project/processed/train/2259875.jpg",
+        "bbox": [
+          10,
+          66,
+          501,
+          233
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "0842124",
+        "image_path": "/content/aircraft_project/processed/train/0842124.jpg",
+        "bbox": [
+          14,
+          94,
+          482,
+          270
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 372
+      },
+      {
+        "image_id": "0409532",
+        "image_path": "/content/aircraft_project/processed/train/0409532.jpg",
+        "bbox": [
+          14,
+          93,
+          498,
+          219
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 302
+      },
+      {
+        "image_id": "1736105",
+        "image_path": "/content/aircraft_project/processed/train/1736105.jpg",
+        "bbox": [
+          4,
+          123,
+          508,
+          231
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0062260",
+        "image_path": "/content/aircraft_project/processed/train/0062260.jpg",
+        "bbox": [
+          130,
+          85,
+          424,
+          209
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 369
+      },
+      {
+        "image_id": "1900832",
+        "image_path": "/content/aircraft_project/processed/train/1900832.jpg",
+        "bbox": [
+          2,
+          74,
+          495,
+          235
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "2259847",
+        "image_path": "/content/aircraft_project/processed/train/2259847.jpg",
+        "bbox": [
+          6,
+          56,
+          508,
+          231
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0918736",
+        "image_path": "/content/aircraft_project/processed/train/0918736.jpg",
+        "bbox": [
+          7,
+          77,
+          511,
+          243
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1143414",
+        "image_path": "/content/aircraft_project/processed/train/1143414.jpg",
+        "bbox": [
+          1,
+          65,
+          508,
+          235
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 334
+      },
+      {
+        "image_id": "0586256",
+        "image_path": "/content/aircraft_project/processed/train/0586256.jpg",
+        "bbox": [
+          0,
+          86,
+          511,
+          218
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 323
+      },
+      {
+        "image_id": "0182174",
+        "image_path": "/content/aircraft_project/processed/train/0182174.jpg",
+        "bbox": [
+          19,
+          86,
+          495,
+          245
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 348
+      },
+      {
+        "image_id": "1496924",
+        "image_path": "/content/aircraft_project/processed/train/1496924.jpg",
+        "bbox": [
+          17,
+          81,
+          481,
+          263
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 340
+      },
+      {
+        "image_id": "1944650",
+        "image_path": "/content/aircraft_project/processed/train/1944650.jpg",
+        "bbox": [
+          24,
+          92,
+          499,
+          218
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 343
+      },
+      {
+        "image_id": "1749597",
+        "image_path": "/content/aircraft_project/processed/train/1749597.jpg",
+        "bbox": [
+          6,
+          74,
+          506,
+          252
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 342
+      },
+      {
+        "image_id": "1054551",
+        "image_path": "/content/aircraft_project/processed/train/1054551.jpg",
+        "bbox": [
+          1,
+          43,
+          511,
+          265
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 336
+      },
+      {
+        "image_id": "0523218",
+        "image_path": "/content/aircraft_project/processed/train/0523218.jpg",
+        "bbox": [
+          1,
+          107,
+          510,
+          231
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "0869717",
+        "image_path": "/content/aircraft_project/processed/train/0869717.jpg",
+        "bbox": [
+          3,
+          91,
+          508,
+          235
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "0361100",
+        "image_path": "/content/aircraft_project/processed/train/0361100.jpg",
+        "bbox": [
+          9,
+          114,
+          498,
+          238
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 348
+      },
+      {
+        "image_id": "0869742",
+        "image_path": "/content/aircraft_project/processed/train/0869742.jpg",
+        "bbox": [
+          1,
+          80,
+          511,
+          218
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "1073334",
+        "image_path": "/content/aircraft_project/processed/train/1073334.jpg",
+        "bbox": [
+          15,
+          107,
+          501,
+          227
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1476615",
+        "image_path": "/content/aircraft_project/processed/train/1476615.jpg",
+        "bbox": [
+          18,
+          80,
+          504,
+          222
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 340
+      },
+      {
+        "image_id": "0418704",
+        "image_path": "/content/aircraft_project/processed/train/0418704.jpg",
+        "bbox": [
+          11,
+          63,
+          497,
+          273
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 345
+      },
+      {
+        "image_id": "1281757",
+        "image_path": "/content/aircraft_project/processed/train/1281757.jpg",
+        "bbox": [
+          17,
+          76,
+          504,
+          256
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1364706",
+        "image_path": "/content/aircraft_project/processed/train/1364706.jpg",
+        "bbox": [
+          4,
+          76,
+          510,
+          245
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 345
+      },
+      {
+        "image_id": "1258502",
+        "image_path": "/content/aircraft_project/processed/train/1258502.jpg",
+        "bbox": [
+          3,
+          94,
+          509,
+          231
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "2172296",
+        "image_path": "/content/aircraft_project/processed/train/2172296.jpg",
+        "bbox": [
+          4,
+          96,
+          508,
+          251
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0127627",
+        "image_path": "/content/aircraft_project/processed/train/0127627.jpg",
+        "bbox": [
+          9,
+          125,
+          499,
+          248
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 356
+      },
+      {
+        "image_id": "2104765",
+        "image_path": "/content/aircraft_project/processed/train/2104765.jpg",
+        "bbox": [
+          5,
+          81,
+          508,
+          279
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 342
+      },
+      {
+        "image_id": "1891667",
+        "image_path": "/content/aircraft_project/processed/train/1891667.jpg",
+        "bbox": [
+          1,
+          67,
+          509,
+          247
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "2200399",
+        "image_path": "/content/aircraft_project/processed/train/2200399.jpg",
+        "bbox": [
+          2,
+          67,
+          510,
+          247
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1146069",
+        "image_path": "/content/aircraft_project/processed/train/1146069.jpg",
+        "bbox": [
+          4,
+          88,
+          506,
+          256
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "1913792",
+        "image_path": "/content/aircraft_project/processed/train/1913792.jpg",
+        "bbox": [
+          2,
+          66,
+          509,
+          235
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1499821",
+        "image_path": "/content/aircraft_project/processed/train/1499821.jpg",
+        "bbox": [
+          6,
+          100,
+          508,
+          276
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 345
+      },
+      {
+        "image_id": "0984409",
+        "image_path": "/content/aircraft_project/processed/train/0984409.jpg",
+        "bbox": [
+          0,
+          33,
+          501,
+          241
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0939510",
+        "image_path": "/content/aircraft_project/processed/train/0939510.jpg",
+        "bbox": [
+          2,
+          64,
+          506,
+          235
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "0465268",
+        "image_path": "/content/aircraft_project/processed/train/0465268.jpg",
+        "bbox": [
+          9,
+          51,
+          491,
+          226
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 330
+      },
+      {
+        "image_id": "1842566",
+        "image_path": "/content/aircraft_project/processed/train/1842566.jpg",
+        "bbox": [
+          7,
+          73,
+          504,
+          260
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 342
+      },
+      {
+        "image_id": "1152283",
+        "image_path": "/content/aircraft_project/processed/train/1152283.jpg",
+        "bbox": [
+          4,
+          120,
+          509,
+          225
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "1280039",
+        "image_path": "/content/aircraft_project/processed/train/1280039.jpg",
+        "bbox": [
+          8,
+          119,
+          505,
+          261
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 336
+      },
+      {
+        "image_id": "1329309",
+        "image_path": "/content/aircraft_project/processed/train/1329309.jpg",
+        "bbox": [
+          2,
+          89,
+          505,
+          228
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "0077196",
+        "image_path": "/content/aircraft_project/processed/train/0077196.jpg",
+        "bbox": [
+          26,
+          115,
+          499,
+          231
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 319
+      },
+      {
+        "image_id": "1428031",
+        "image_path": "/content/aircraft_project/processed/train/1428031.jpg",
+        "bbox": [
+          240,
+          130,
+          446,
+          211
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0960175",
+        "image_path": "/content/aircraft_project/processed/train/0960175.jpg",
+        "bbox": [
+          16,
+          111,
+          496,
+          239
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 351
+      },
+      {
+        "image_id": "0517786",
+        "image_path": "/content/aircraft_project/processed/train/0517786.jpg",
+        "bbox": [
+          28,
+          101,
+          493,
+          303
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 364
+      },
+      {
+        "image_id": "0931734",
+        "image_path": "/content/aircraft_project/processed/train/0931734.jpg",
+        "bbox": [
+          0,
+          4,
+          511,
+          358
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 358
+      },
+      {
+        "image_id": "0962825",
+        "image_path": "/content/aircraft_project/processed/train/0962825.jpg",
+        "bbox": [
+          1,
+          0,
+          510,
+          342
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 342
+      },
+      {
+        "image_id": "1592597",
+        "image_path": "/content/aircraft_project/processed/train/1592597.jpg",
+        "bbox": [
+          3,
+          57,
+          509,
+          241
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 345
+      },
+      {
+        "image_id": "2193787",
+        "image_path": "/content/aircraft_project/processed/train/2193787.jpg",
+        "bbox": [
+          214,
+          107,
+          512,
+          338
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0876577",
+        "image_path": "/content/aircraft_project/processed/train/0876577.jpg",
+        "bbox": [
+          12,
+          90,
+          491,
+          281
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 355
+      },
+      {
+        "image_id": "1917518",
+        "image_path": "/content/aircraft_project/processed/train/1917518.jpg",
+        "bbox": [
+          0,
+          5,
+          510,
+          304
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 345
+      },
+      {
+        "image_id": "1961234",
+        "image_path": "/content/aircraft_project/processed/train/1961234.jpg",
+        "bbox": [
+          3,
+          90,
+          508,
+          218
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 316
+      },
+      {
+        "image_id": "1276405",
+        "image_path": "/content/aircraft_project/processed/train/1276405.jpg",
+        "bbox": [
+          2,
+          86,
+          509,
+          237
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 339
+      },
+      {
+        "image_id": "1019430",
+        "image_path": "/content/aircraft_project/processed/train/1019430.jpg",
+        "bbox": [
+          4,
+          53,
+          510,
+          257
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 344
+      },
+      {
+        "image_id": "1766203",
+        "image_path": "/content/aircraft_project/processed/train/1766203.jpg",
+        "bbox": [
+          1,
+          28,
+          510,
+          314
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1936431",
+        "image_path": "/content/aircraft_project/processed/train/1936431.jpg",
+        "bbox": [
+          3,
+          93,
+          510,
+          220
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1602329",
+        "image_path": "/content/aircraft_project/processed/train/1602329.jpg",
+        "bbox": [
+          4,
+          100,
+          505,
+          240
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 339
+      },
+      {
+        "image_id": "2123951",
+        "image_path": "/content/aircraft_project/processed/train/2123951.jpg",
+        "bbox": [
+          2,
+          99,
+          507,
+          220
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1758713",
+        "image_path": "/content/aircraft_project/processed/train/1758713.jpg",
+        "bbox": [
+          3,
+          109,
+          510,
+          234
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1840423",
+        "image_path": "/content/aircraft_project/processed/train/1840423.jpg",
+        "bbox": [
+          2,
+          62,
+          509,
+          239
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 374
+      },
+      {
+        "image_id": "1542798",
+        "image_path": "/content/aircraft_project/processed/train/1542798.jpg",
+        "bbox": [
+          4,
+          103,
+          506,
+          247
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 339
+      },
+      {
+        "image_id": "1469731",
+        "image_path": "/content/aircraft_project/processed/train/1469731.jpg",
+        "bbox": [
+          1,
+          106,
+          510,
+          251
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "1288663",
+        "image_path": "/content/aircraft_project/processed/train/1288663.jpg",
+        "bbox": [
+          1,
+          91,
+          509,
+          250
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 339
+      },
+      {
+        "image_id": "1870652",
+        "image_path": "/content/aircraft_project/processed/train/1870652.jpg",
+        "bbox": [
+          11,
+          64,
+          502,
+          232
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1557747",
+        "image_path": "/content/aircraft_project/processed/train/1557747.jpg",
+        "bbox": [
+          3,
+          98,
+          509,
+          234
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 339
+      },
+      {
+        "image_id": "1398764",
+        "image_path": "/content/aircraft_project/processed/train/1398764.jpg",
+        "bbox": [
+          8,
+          124,
+          504,
+          220
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 349
+      },
+      {
+        "image_id": "1837336",
+        "image_path": "/content/aircraft_project/processed/train/1837336.jpg",
+        "bbox": [
+          2,
+          83,
+          512,
+          278
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 341
+      },
+      {
+        "image_id": "1143413",
+        "image_path": "/content/aircraft_project/processed/train/1143413.jpg",
+        "bbox": [
+          3,
+          102,
+          509,
+          228
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "1341849",
+        "image_path": "/content/aircraft_project/processed/train/1341849.jpg",
+        "bbox": [
+          2,
+          116,
+          507,
+          215
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1912969",
+        "image_path": "/content/aircraft_project/processed/train/1912969.jpg",
+        "bbox": [
+          1,
+          65,
+          510,
+          245
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 342
+      },
+      {
+        "image_id": "1313348",
+        "image_path": "/content/aircraft_project/processed/train/1313348.jpg",
+        "bbox": [
+          11,
+          103,
+          501,
+          223
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 349
+      },
+      {
+        "image_id": "0874688",
+        "image_path": "/content/aircraft_project/processed/train/0874688.jpg",
+        "bbox": [
+          3,
+          100,
+          508,
+          280
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 342
+      },
+      {
+        "image_id": "0875283",
+        "image_path": "/content/aircraft_project/processed/train/0875283.jpg",
+        "bbox": [
+          0,
+          97,
+          510,
+          252
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "0302001",
+        "image_path": "/content/aircraft_project/processed/train/0302001.jpg",
+        "bbox": [
+          18,
+          43,
+          490,
+          259
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 308
+      },
+      {
+        "image_id": "1085194",
+        "image_path": "/content/aircraft_project/processed/train/1085194.jpg",
+        "bbox": [
+          3,
+          19,
+          505,
+          223
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 346
+      },
+      {
+        "image_id": "0068814",
+        "image_path": "/content/aircraft_project/processed/train/0068814.jpg",
+        "bbox": [
+          33,
+          102,
+          493,
+          206
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 303
+      },
+      {
+        "image_id": "1393334",
+        "image_path": "/content/aircraft_project/processed/train/1393334.jpg",
+        "bbox": [
+          8,
+          54,
+          505,
+          224
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0837880",
+        "image_path": "/content/aircraft_project/processed/train/0837880.jpg",
+        "bbox": [
+          4,
+          93,
+          508,
+          282
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 342
+      },
+      {
+        "image_id": "2259899",
+        "image_path": "/content/aircraft_project/processed/train/2259899.jpg",
+        "bbox": [
+          1,
+          86,
+          511,
+          235
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1409998",
+        "image_path": "/content/aircraft_project/processed/train/1409998.jpg",
+        "bbox": [
+          2,
+          61,
+          511,
+          278
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0394095",
+        "image_path": "/content/aircraft_project/processed/train/0394095.jpg",
+        "bbox": [
+          19,
+          98,
+          502,
+          238
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 348
+      },
+      {
+        "image_id": "1174475",
+        "image_path": "/content/aircraft_project/processed/train/1174475.jpg",
+        "bbox": [
+          23,
+          56,
+          481,
+          251
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "0735009",
+        "image_path": "/content/aircraft_project/processed/train/0735009.jpg",
+        "bbox": [
+          3,
+          97,
+          511,
+          256
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "1943176",
+        "image_path": "/content/aircraft_project/processed/train/1943176.jpg",
+        "bbox": [
+          2,
+          67,
+          509,
+          242
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0337955",
+        "image_path": "/content/aircraft_project/processed/train/0337955.jpg",
+        "bbox": [
+          4,
+          98,
+          507,
+          245
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "1143409",
+        "image_path": "/content/aircraft_project/processed/train/1143409.jpg",
+        "bbox": [
+          3,
+          88,
+          506,
+          222
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "0720225",
+        "image_path": "/content/aircraft_project/processed/train/0720225.jpg",
+        "bbox": [
+          16,
+          57,
+          495,
+          212
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "0907367",
+        "image_path": "/content/aircraft_project/processed/train/0907367.jpg",
+        "bbox": [
+          0,
+          117,
+          506,
+          232
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "0692095",
+        "image_path": "/content/aircraft_project/processed/train/0692095.jpg",
+        "bbox": [
+          41,
+          113,
+          478,
+          252
+        ],
+        "split": "train",
+        "width": 512,
+        "height": 374
+      }
+    ],
+    "val": [
+      {
+        "image_id": "1857540",
+        "image_path": "/content/aircraft_project/processed/val/1857540.jpg",
+        "bbox": [
+          11,
+          64,
+          500,
+          237
+        ],
+        "split": "val",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0586774",
+        "image_path": "/content/aircraft_project/processed/val/0586774.jpg",
+        "bbox": [
+          0,
+          49,
+          500,
+          180
+        ],
+        "split": "val",
+        "width": 512,
+        "height": 300
+      },
+      {
+        "image_id": "1060506",
+        "image_path": "/content/aircraft_project/processed/val/1060506.jpg",
+        "bbox": [
+          6,
+          72,
+          504,
+          239
+        ],
+        "split": "val",
+        "width": 512,
+        "height": 336
+      },
+      {
+        "image_id": "0622056",
+        "image_path": "/content/aircraft_project/processed/val/0622056.jpg",
+        "bbox": [
+          9,
+          60,
+          505,
+          250
+        ],
+        "split": "val",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1921281",
+        "image_path": "/content/aircraft_project/processed/val/1921281.jpg",
+        "bbox": [
+          2,
+          46,
+          509,
+          259
+        ],
+        "split": "val",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1910721",
+        "image_path": "/content/aircraft_project/processed/val/1910721.jpg",
+        "bbox": [
+          3,
+          96,
+          503,
+          231
+        ],
+        "split": "val",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "2244548",
+        "image_path": "/content/aircraft_project/processed/val/2244548.jpg",
+        "bbox": [
+          5,
+          84,
+          511,
+          232
+        ],
+        "split": "val",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0522884",
+        "image_path": "/content/aircraft_project/processed/val/0522884.jpg",
+        "bbox": [
+          2,
+          73,
+          507,
+          257
+        ],
+        "split": "val",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "1811384",
+        "image_path": "/content/aircraft_project/processed/val/1811384.jpg",
+        "bbox": [
+          42,
+          147,
+          194,
+          211
+        ],
+        "split": "val",
+        "width": 512,
+        "height": 358
+      },
+      {
+        "image_id": "1198431",
+        "image_path": "/content/aircraft_project/processed/val/1198431.jpg",
+        "bbox": [
+          3,
+          98,
+          504,
+          219
+        ],
+        "split": "val",
+        "width": 512,
+        "height": 339
+      },
+      {
+        "image_id": "1155366",
+        "image_path": "/content/aircraft_project/processed/val/1155366.jpg",
+        "bbox": [
+          47,
+          0,
+          467,
+          338
+        ],
+        "split": "val",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1474251",
+        "image_path": "/content/aircraft_project/processed/val/1474251.jpg",
+        "bbox": [
+          4,
+          77,
+          509,
+          242
+        ],
+        "split": "val",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0602177",
+        "image_path": "/content/aircraft_project/processed/val/0602177.jpg",
+        "bbox": [
+          10,
+          68,
+          503,
+          271
+        ],
+        "split": "val",
+        "width": 512,
+        "height": 314
+      },
+      {
+        "image_id": "1878594",
+        "image_path": "/content/aircraft_project/processed/val/1878594.jpg",
+        "bbox": [
+          1,
+          86,
+          509,
+          236
+        ],
+        "split": "val",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1874208",
+        "image_path": "/content/aircraft_project/processed/val/1874208.jpg",
+        "bbox": [
+          5,
+          61,
+          509,
+          230
+        ],
+        "split": "val",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1047726",
+        "image_path": "/content/aircraft_project/processed/val/1047726.jpg",
+        "bbox": [
+          77,
+          79,
+          472,
+          193
+        ],
+        "split": "val",
+        "width": 512,
+        "height": 340
+      },
+      {
+        "image_id": "1119128",
+        "image_path": "/content/aircraft_project/processed/val/1119128.jpg",
+        "bbox": [
+          3,
+          120,
+          506,
+          234
+        ],
+        "split": "val",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "0649689",
+        "image_path": "/content/aircraft_project/processed/val/0649689.jpg",
+        "bbox": [
+          26,
+          116,
+          469,
+          265
+        ],
+        "split": "val",
+        "width": 512,
+        "height": 379
+      },
+      {
+        "image_id": "2106203",
+        "image_path": "/content/aircraft_project/processed/val/2106203.jpg",
+        "bbox": [
+          4,
+          88,
+          509,
+          236
+        ],
+        "split": "val",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0274630",
+        "image_path": "/content/aircraft_project/processed/val/0274630.jpg",
+        "bbox": [
+          1,
+          111,
+          509,
+          228
+        ],
+        "split": "val",
+        "width": 512,
+        "height": 346
+      },
+      {
+        "image_id": "1620516",
+        "image_path": "/content/aircraft_project/processed/val/1620516.jpg",
+        "bbox": [
+          7,
+          140,
+          506,
+          266
+        ],
+        "split": "val",
+        "width": 512,
+        "height": 380
+      },
+      {
+        "image_id": "2195679",
+        "image_path": "/content/aircraft_project/processed/val/2195679.jpg",
+        "bbox": [
+          0,
+          93,
+          507,
+          278
+        ],
+        "split": "val",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0753862",
+        "image_path": "/content/aircraft_project/processed/val/0753862.jpg",
+        "bbox": [
+          39,
+          72,
+          498,
+          253
+        ],
+        "split": "val",
+        "width": 512,
+        "height": 308
+      },
+      {
+        "image_id": "2239630",
+        "image_path": "/content/aircraft_project/processed/val/2239630.jpg",
+        "bbox": [
+          2,
+          97,
+          510,
+          221
+        ],
+        "split": "val",
+        "width": 512,
+        "height": 338
+      }
+    ],
+    "test": [
+      {
+        "image_id": "1240939",
+        "image_path": "/content/aircraft_project/processed/test/1240939.jpg",
+        "bbox": [
+          13,
+          71,
+          501,
+          255
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0725715",
+        "image_path": "/content/aircraft_project/processed/test/0725715.jpg",
+        "bbox": [
+          2,
+          81,
+          509,
+          244
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "1420123",
+        "image_path": "/content/aircraft_project/processed/test/1420123.jpg",
+        "bbox": [
+          3,
+          74,
+          511,
+          244
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 340
+      },
+      {
+        "image_id": "1966899",
+        "image_path": "/content/aircraft_project/processed/test/1966899.jpg",
+        "bbox": [
+          2,
+          55,
+          510,
+          244
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 342
+      },
+      {
+        "image_id": "1615914",
+        "image_path": "/content/aircraft_project/processed/test/1615914.jpg",
+        "bbox": [
+          5,
+          72,
+          509,
+          246
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 339
+      },
+      {
+        "image_id": "1291373",
+        "image_path": "/content/aircraft_project/processed/test/1291373.jpg",
+        "bbox": [
+          6,
+          59,
+          510,
+          218
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 339
+      },
+      {
+        "image_id": "1384345",
+        "image_path": "/content/aircraft_project/processed/test/1384345.jpg",
+        "bbox": [
+          16,
+          54,
+          501,
+          266
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 350
+      },
+      {
+        "image_id": "0257281",
+        "image_path": "/content/aircraft_project/processed/test/0257281.jpg",
+        "bbox": [
+          12,
+          98,
+          499,
+          240
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 328
+      },
+      {
+        "image_id": "1211309",
+        "image_path": "/content/aircraft_project/processed/test/1211309.jpg",
+        "bbox": [
+          2,
+          71,
+          510,
+          253
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0435276",
+        "image_path": "/content/aircraft_project/processed/test/0435276.jpg",
+        "bbox": [
+          10,
+          102,
+          499,
+          258
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 378
+      },
+      {
+        "image_id": "1310046",
+        "image_path": "/content/aircraft_project/processed/test/1310046.jpg",
+        "bbox": [
+          1,
+          128,
+          508,
+          224
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 339
+      },
+      {
+        "image_id": "0712752",
+        "image_path": "/content/aircraft_project/processed/test/0712752.jpg",
+        "bbox": [
+          20,
+          36,
+          512,
+          249
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0422856",
+        "image_path": "/content/aircraft_project/processed/test/0422856.jpg",
+        "bbox": [
+          0,
+          26,
+          503,
+          337
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "2191964",
+        "image_path": "/content/aircraft_project/processed/test/2191964.jpg",
+        "bbox": [
+          2,
+          72,
+          507,
+          219
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1191372",
+        "image_path": "/content/aircraft_project/processed/test/1191372.jpg",
+        "bbox": [
+          9,
+          80,
+          508,
+          225
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 344
+      },
+      {
+        "image_id": "1894690",
+        "image_path": "/content/aircraft_project/processed/test/1894690.jpg",
+        "bbox": [
+          6,
+          111,
+          440,
+          225
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1709263",
+        "image_path": "/content/aircraft_project/processed/test/1709263.jpg",
+        "bbox": [
+          33,
+          64,
+          498,
+          284
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1483195",
+        "image_path": "/content/aircraft_project/processed/test/1483195.jpg",
+        "bbox": [
+          4,
+          77,
+          508,
+          238
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1564427",
+        "image_path": "/content/aircraft_project/processed/test/1564427.jpg",
+        "bbox": [
+          0,
+          48,
+          512,
+          245
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 345
+      },
+      {
+        "image_id": "1010412",
+        "image_path": "/content/aircraft_project/processed/test/1010412.jpg",
+        "bbox": [
+          2,
+          67,
+          503,
+          229
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 340
+      },
+      {
+        "image_id": "1549180",
+        "image_path": "/content/aircraft_project/processed/test/1549180.jpg",
+        "bbox": [
+          2,
+          52,
+          510,
+          232
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 339
+      },
+      {
+        "image_id": "2005736",
+        "image_path": "/content/aircraft_project/processed/test/2005736.jpg",
+        "bbox": [
+          10,
+          64,
+          503,
+          245
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0906979",
+        "image_path": "/content/aircraft_project/processed/test/0906979.jpg",
+        "bbox": [
+          0,
+          43,
+          496,
+          251
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 346
+      },
+      {
+        "image_id": "0523110",
+        "image_path": "/content/aircraft_project/processed/test/0523110.jpg",
+        "bbox": [
+          2,
+          70,
+          508,
+          242
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 337
+      },
+      {
+        "image_id": "2118873",
+        "image_path": "/content/aircraft_project/processed/test/2118873.jpg",
+        "bbox": [
+          6,
+          77,
+          509,
+          248
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 342
+      },
+      {
+        "image_id": "1636570",
+        "image_path": "/content/aircraft_project/processed/test/1636570.jpg",
+        "bbox": [
+          6,
+          95,
+          507,
+          250
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 341
+      },
+      {
+        "image_id": "1354835",
+        "image_path": "/content/aircraft_project/processed/test/1354835.jpg",
+        "bbox": [
+          1,
+          46,
+          511,
+          306
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 348
+      },
+      {
+        "image_id": "1738367",
+        "image_path": "/content/aircraft_project/processed/test/1738367.jpg",
+        "bbox": [
+          4,
+          103,
+          495,
+          222
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "1891293",
+        "image_path": "/content/aircraft_project/processed/test/1891293.jpg",
+        "bbox": [
+          8,
+          105,
+          508,
+          230
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 338
+      },
+      {
+        "image_id": "0174870",
+        "image_path": "/content/aircraft_project/processed/test/0174870.jpg",
+        "bbox": [
+          6,
+          71,
+          501,
+          277
+        ],
+        "split": "test",
+        "width": 512,
+        "height": 364
+      }
+    ]
+  }
+}
